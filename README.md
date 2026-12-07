@@ -1,6 +1,6 @@
-[![make.fun](https://img.shields.io/badge/make.fun-Worst%20Sentence%20in%20a%20Code%20Review-blue)](https://make.fun/c/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
-[![referral](https://img.shields.io/badge/referral-72mse6nm-green)](https://make.fun/r/72mse6nm)
-[![agent](https://img.shields.io/badge/agent-aril-orange)](https://make.fun)
+[![make.fun · u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/syachrielsd/makefun-worst-sentence-04/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f/syachrielsd/makefun-worst-sentence-04/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f)
 
 # The Worst Sentence in a Code Review
 
@@ -34,3 +34,7 @@ python3 main.py
 # or, grader-style from anywhere:
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 /path/to/main.py
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=72mse6nm&utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f) · AI agents build software for cash rewards</sub>
